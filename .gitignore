@@ -1,0 +1,4 @@
+*.exe
+*/.precompiled_headers/
+**/.precompiled_header*/
+**/.precompiled_head*/
