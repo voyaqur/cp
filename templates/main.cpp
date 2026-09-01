@@ -1,16 +1,15 @@
 #include <bits/stdc++.h>
-using namespace std;
 
-int t=1;
-
-void solve() {
-	
+void solve(){
+  
 }
 
 int main() {
-	ios::sync_with_stdio(false);
-	cin.tie(nullptr);
-	cin >> t;
+  std::ios_base::sync_with_stdio(false);
+  std::cin.tie(nullptr);
+
+  int t=1;
+  std::cin >> t;
 	while (t--)
 		solve();
 }
